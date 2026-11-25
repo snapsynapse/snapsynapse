@@ -2,7 +2,9 @@
 
 # Sam Rogers
 
-I build tools that make coding agents prove their work and check what they're about to act on.
+I help teams put AI into practice through technical enablement, workflow design, and hands-on building. I built and led the first YouTube Certified Online Training Program at Google; today I build tools that make AI-assisted work easier to inspect.
+
+I'm president and principal consultant at [Snap Synapse](https://snapsynapse.com/), my consulting and tooling business, and founder of [PAICE.work PBC](https://paice.foundation/), where I'm working to make AI collaboration measurable, teachable, and governable. I also host [Signals & Subtractions](https://sigsub.show/).
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/snapsynapse)
 [![Snap Synapse](https://img.shields.io/badge/Snap%20Synapse-333333)](https://snapsynapse.com/?utm_source=github&utm_medium=profile)
@@ -11,53 +13,61 @@ I build tools that make coding agents prove their work and check what they're ab
 [![sam-rogers.com](https://img.shields.io/badge/sam--rogers.com-333333?logo=rss&logoColor=white)](https://sam-rogers.com/)
 [![Signals & Subtractions · Show](https://img.shields.io/badge/Signals%20%26%20Subtractions%20%C2%B7%20Show-FF6719?logo=youtube&logoColor=white)](https://sigsub.show/)
 
-## Drop one into your workflow
+For client work, [bring a workflow or adoption problem](https://snapsynapse.com/). For an in-house role, start with my [resume](https://resume.sam-rogers.com/) and [evidence ledger](https://github.com/snapsynapse/resume/blob/main/EVIDENCE.md).
 
-| If you need to... | Use | First step |
+## Work you can inspect
+
+These projects show how I approach engineering, teaching, and accountable AI use. Each links to a concrete example or first-use path.
+
+| If you're evaluating... | Project | Start here |
 |---|---|---|
-| Check an agent's claims about a change before you merge it, locally or in CI | [Harnessie](https://github.com/snapsynapse/harnessie) | `pip install harnessie` and follow the [quick start](https://github.com/snapsynapse/harnessie#quick-start), or gate pull requests with the [Verify Action](https://github.com/snapsynapse/harnessie-verify-action#quickstart-the-safe-pattern) |
-| Check an assistant setup guide before an agent acts on it | [GuideCheck](https://github.com/snapsynapse/guidecheck) | Clone it and run the standard-library Python verifier on a known-bad guide, per [Try it](https://github.com/snapsynapse/guidecheck#try-it) |
-| Catch new accessibility regressions without failing on the debt you already have | [A11y Audit](https://github.com/snapsynapse/skill-a11y-audit) | [Install the skill](https://github.com/snapsynapse/skill-a11y-audit#install), then ask your agent to run an accessibility audit |
-| Notice when an agent skill bundle has drifted from what you reviewed | [Skill Provenance](https://github.com/snapsynapse/skill-provenance), listed in [Awesome OpenClaw Skills](https://github.com/VoltAgent/awesome-openclaw-skills) | [Preview and install](https://github.com/snapsynapse/skill-provenance#quick-install) a pinned release with `gh skill` |
-| Keep a sourced reference in Git and build its site, JSON API, and MCP interface from one source | [Knowledge as Code](https://github.com/snapsynapse/knowledge-as-code-template) | Clone it, then run `node scripts/init.js ../my-knowledge-base` per the [quick start](https://github.com/snapsynapse/knowledge-as-code-template#quick-start) |
+| How I check agent-written changes before accepting them | [Harnessie](https://github.com/snapsynapse/harnessie) | [A recorded failure and fix](https://github.com/snapsynapse/harnessie#a-recorded-result), then [try checks on an existing change](https://github.com/snapsynapse/harnessie#try-it-on-your-own-change) |
+| How I turn an API behavior problem into a teachable standard and tool | [Graceful Boundaries](https://github.com/snapsynapse/graceful-boundaries) | [Grade an API's limit responses](https://github.com/snapsynapse/graceful-boundaries#grade-any-api-in-10-seconds) and follow the reported next step |
+| How I make an agent's setup instructions reviewable | [GuideCheck](https://github.com/snapsynapse/guidecheck) | [Reproduce a rejected guide, inspect the repair, and check it again](https://github.com/snapsynapse/guidecheck#try-it); conformance doesn't establish safety |
+| How I measure delegated AI work while preserving gaps and estimates | [Delegated Watch](https://github.com/snapsynapse/delegated-watch) | [Run the synthetic import scenarios](https://github.com/snapsynapse/delegated-watch#try-it-on-the-synthetic-fixtures), including a refused counter regression |
+| How I document and check changes to agent skill bundles | [Skill Provenance](https://github.com/snapsynapse/skill-provenance) | [Change a copied file and see the validator name the mismatch](https://github.com/snapsynapse/skill-provenance#see-it-catch-a-changed-file), without running the target skill |
 
-If you try one, open an issue with what happened: the result you got, or where it stopped you. If it saved you time, a star helps the next person with the same problem find it.
+Each example has a stated scope and limits. For a role or project, let's compare the actual requirements with the relevant artifacts.
 
 ## How I build
 
-- I run a governed multi-model development practice: one vendor's agent writes, a different vendor's agent verifies, acceptance checks are stated before the work starts, and permission tiers sit at the server boundary. [How it works](https://sam-rogers.com/facilitator-in-the-machine). It's one operator's practice, not a claim about a team's production infrastructure.
+- I run a governed multi-model development practice: one vendor's agent writes, a different vendor's agent verifies, acceptance checks are stated before the work starts, and permission tiers sit at the server boundary. [How it works](https://sam-rogers.com/facilitator-in-the-machine). This is my own operating practice.
 - I contribute upstream when a project already does most of what I need, and credit what I build on. Five of my pull requests were merged across Nate B. Jones' [Open Brain](https://github.com/NateBJones-Projects/OB1/pulls?q=is%3Apr+author%3Asnapsynapse+is%3Amerged) and [Ringer](https://github.com/NateBJones-Projects/ringer/pulls?q=is%3Apr+author%3Asnapsynapse+is%3Amerged), including Obsidian import, local Ollama embeddings, graceful shutdown with regression tests, and a Pages [deployment workflow](https://github.com/NateBJones-Projects/OB1/pull/342).
-- Even my [resume](https://github.com/snapsynapse/resume) is an open codebase, with an [evidence ledger](https://github.com/snapsynapse/resume/blob/main/EVIDENCE.md) that states what each claim rests on and where it stops. It's also the place to start for an in-house role.
+- My [resume is an open codebase](https://github.com/snapsynapse/resume), with an [evidence ledger](https://github.com/snapsynapse/resume/blob/main/EVIDENCE.md) that distinguishes public artifacts from claims that need a reference check.
+- [Skill Provenance is listed in Awesome OpenClaw Skills](https://github.com/VoltAgent/awesome-openclaw-skills), an external discovery listing.
 
 <details>
-<summary>More tools</summary>
+<summary>More tools, specifications, and patterns</summary>
 
-| Project | Use it when... |
+| Project | What it provides |
 |---|---|
-| [Agentlink](https://github.com/snapsynapse/agentlink) | One `AGENTS.md` needs to reach every AI coding tool through symlinks, not generated copies; continues Martin Mose Facondini's [original project](https://github.com/snapsynapse/agentlink/blob/main/NOTICE) |
-| [Delegated Watch](https://github.com/snapsynapse/delegated-watch) | Work delegated to AI models needs a local-first record, counted in tokens, that won't lower a committed number without a stated reason |
-| [AI Tool Watch](https://github.com/snapsynapse/ai-tool-watch) | AI capability claims need a plain-language, model-checked reference |
-| [HardGuard25](https://github.com/snapsynapse/hardguard25) | Identifiers need to be safer for people to read and transcribe |
-| [PrompterKit](https://github.com/snapsynapse/prompter-kit) | Elgato Prompter scripts need text import, export, or a local library backup; builds on an MIT-licensed importer; maintenance-only |
-| [substack2md](https://github.com/snapsynapse/substack2md) | A Substack reading archive needs to become local, Obsidian-friendly Markdown |
+| [A11y Audit](https://github.com/snapsynapse/skill-a11y-audit) | Accessibility regression checks against a reviewed baseline; [see the baseline gate work](https://github.com/snapsynapse/skill-a11y-audit#see-the-baseline-gate-work) |
+| [Knowledge-as-Code](https://github.com/snapsynapse/knowledge-as-code-template) | A generator for a sourced reference site's HTML, JSON API, discovery files, and optional local MCP interface |
+| [Harnessie Verify Action](https://github.com/snapsynapse/harnessie-verify-action) | Pull-request verification in CI; start with the [safe setup pattern](https://github.com/snapsynapse/harnessie-verify-action#quickstart-the-safe-pattern) |
+| [HardGuard25](https://github.com/snapsynapse/hardguard25) | Human-readable identifiers using a low-confusion alphabet; maintenance-only |
+| [substack2md](https://github.com/snapsynapse/substack2md) | Local, Obsidian-friendly Markdown from a Substack reading archive; maintenance-only |
+| [AIDR](https://github.com/snapsynapse/aidr) | One portable AI Decision Record for positions, preserved dissent, and human arbitration |
+| [Turnfile](https://github.com/snapsynapse/turnfile) | Explicit turns and auditable disagreement between peer agents; specification frozen, tooling maintained |
+| [Obligation First](https://github.com/snapsynapse/obligation-first) | Machine-readable structure around who owes what to whom in laws, cases, and agreements |
+| [PubLedge](https://github.com/snapsynapse/publedge) | Portable publication records with source-to-manifest hash checks; standalone expansion is parked |
+| [AI Posture](https://github.com/snapsynapse/ai-posture) | A maintained supporting framework for understanding and communicating aggregated intelligence; new product development is paused |
+
+Maintenance-only means fixes and compatibility work within the existing scope.
 
 </details>
 
 <details>
-<summary>Specs, patterns, and data projects</summary>
+<summary>Retired projects and dated references</summary>
 
-| Project | Use it when... |
+Archived repositories remain available to read and fork. Retained references carry their own record dates and qualifications; availability doesn't establish currentness.
+
+| Project | Current state |
 |---|---|
-| [Turnfile](https://github.com/snapsynapse/turnfile) | Peer agents need auditable disagreement, explicit turns, and human-governed resolution |
-| [AIDR](https://github.com/snapsynapse/aidr) | A consequential AI-assisted decision needs positions, preserved dissent, and human arbitration in one file |
-| [Graceful Boundaries](https://github.com/snapsynapse/graceful-boundaries) | A service needs to communicate operational limits clearly to people and agents |
-| [EveryAILaw](https://everyailaw.com/) | Software needs structured, source-linked AI law data |
-| [AI Incident Law](https://github.com/snapsynapse/ai-incident-law) | AI-related legal and regulatory incidents need searchable, source-linked public tracking |
-| [Obligation First](https://github.com/snapsynapse/obligation-first) | Laws, cases, and agreements need machine-readable structure around who owes what to whom |
-| [PubLedge](https://github.com/snapsynapse/publedge) | Public interpretations and notices need verifiable, hash-pinned publication records |
-| [Siteline](https://siteline.to/) | A website needs an agent-usability scan |
-| [PAICE](https://paice.work/) | A team wants behavioral evidence about how people work with uncertain AI output |
-| [AI Posture](https://github.com/snapsynapse/ai-posture) | A team needs a shared mental model for aggregated intelligence; a supporting framework, not a scored product |
+| [Agentlink](https://github.com/snapsynapse/agentlink) | Archived. Symlink-based sharing of one `AGENTS.md` across coding tools; a continuation of Martin Mose Facondini's [original project](https://github.com/snapsynapse/agentlink/blob/main/NOTICE) |
+| [PrompterKit](https://github.com/snapsynapse/prompter-kit) | Archived. Elgato Prompter text conversion, library backup, and CLI automation; the [project record](https://prompterkit.app/) remains online |
+| [AI Tool Watch](https://github.com/snapsynapse/ai-tool-watch) | Frozen reference. Retained AI capability records with sources and individual review dates; routine updates and scheduled verification have stopped |
+| [EveryAILaw](https://everyailaw.com/) | Retained, source-linked AI law reference; check each record's dates and qualifications |
+| [AI Incident Law](https://github.com/snapsynapse/ai-incident-law) | Frozen corpus of public legal and regulatory matters involving AI; retained search and MCP access, with a correction route |
 
 </details>
 
@@ -65,7 +75,7 @@ If you try one, open an issue with what happened: the result you got, or where i
 
 ## Why
 
-I'm here to improve how different intelligences work together, so our decisions get wiser, not just smarter. The tools above are the part of that you can install. The rest happens in public conversation on [Signals & Subtractions](https://sigsub.show/), in [longer writing](https://sam-rogers.com/), and in [client work](https://snapsynapse.com/?utm_source=github&utm_medium=profile).
+I'm here to improve how different intelligences work together, so our decisions get wiser, not just smarter. The projects above make parts of that work inspectable. I explore the same questions on [Signals & Subtractions](https://sigsub.show/), in [longer writing](https://sam-rogers.com/), and in [client work](https://snapsynapse.com/?utm_source=github&utm_medium=profile).
 
-- Mission funding or partnership: [PAICE.work PBC](https://paice.foundation/#support), which I founded.
-- Open-source sponsorship supports the specifications, tests, and public tooling: [GitHub Sponsors](https://github.com/sponsors/snapsynapse).
+- Mission funding or partnership: [PAICE.work PBC](https://paice.foundation/#support).
+- Open-source sponsorship supports specifications, tests, and public tooling. Client engagements run through Snap Synapse; sponsor the open work through [GitHub Sponsors](https://github.com/sponsors/snapsynapse).
