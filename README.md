@@ -4,7 +4,7 @@
 
 I help teams put AI into practice through technical enablement, workflow design, and hands-on building. I built and led the first YouTube Certified Online Training Program at Google; today I build tools that make AI-assisted work easier to inspect.
 
-I'm president and principal consultant at [Snap Synapse](https://snapsynapse.com/), my consulting and tooling business, and founder of [PAICE.work PBC](https://paice.foundation/), where I'm working to make AI collaboration measurable, teachable, and governable. I also host [Signals & Subtractions](https://sigsub.show/).
+I'm president and principal consultant at [Snap Synapse](https://snapsynapse.com/), my consulting and tooling business. I also host [Signals & Subtractions](https://sigsub.show/).
 
 [![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/snapsynapse)
 [![Snap Synapse](https://img.shields.io/badge/Snap%20Synapse-333333)](https://snapsynapse.com/?utm_source=github&utm_medium=profile)
@@ -77,5 +77,4 @@ Archived repositories remain available to read and fork. Retained references car
 
 I'm here to improve how different intelligences work together, so our decisions get wiser, not just smarter. The projects above make parts of that work inspectable. I explore the same questions on [Signals & Subtractions](https://sigsub.show/), in [longer writing](https://sam-rogers.com/), and in [client work](https://snapsynapse.com/?utm_source=github&utm_medium=profile).
 
-- Mission funding or partnership: [PAICE.work PBC](https://paice.foundation/#support).
-- Open-source sponsorship supports specifications, tests, and public tooling. Client engagements run through Snap Synapse; sponsor the open work through [GitHub Sponsors](https://github.com/sponsors/snapsynapse).
+Open-source sponsorship supports specifications, tests, and public tooling. Client engagements run through Snap Synapse; sponsor the open work through [GitHub Sponsors](https://github.com/sponsors/snapsynapse).
