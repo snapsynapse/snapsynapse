@@ -22,7 +22,7 @@ These projects show how I approach engineering, teaching, and accountable AI use
 | If you're evaluating... | Project | Start here |
 |---|---|---|
 | How I check agent-written changes before accepting them | [Harnessie](https://github.com/snapsynapse/harnessie) | [A recorded failure and fix](https://github.com/snapsynapse/harnessie#a-recorded-result), then [try checks on an existing change](https://github.com/snapsynapse/harnessie#try-it-on-your-own-change) |
-| How I turn an API behavior problem into a teachable standard and tool | [Graceful Boundaries](https://github.com/snapsynapse/graceful-boundaries) | [Grade an API's limit responses](https://github.com/snapsynapse/graceful-boundaries#grade-any-api-in-10-seconds) and follow the reported next step |
+| How I turn an API behavior problem into a teachable standard and tool | [Graceful Boundaries](https://github.com/snapsynapse/graceful-boundaries), maintenance-only | [Grade an API's limit responses](https://github.com/snapsynapse/graceful-boundaries#grade-any-api-in-10-seconds) and follow the reported next step |
 | How I make an agent's setup instructions reviewable | [GuideCheck](https://github.com/snapsynapse/guidecheck) | [Reproduce a rejected guide, inspect the repair, and check it again](https://github.com/snapsynapse/guidecheck#try-it); conformance doesn't establish safety |
 | How I measure delegated AI work while preserving gaps and estimates | [Delegated Watch](https://github.com/snapsynapse/delegated-watch) | [Run the synthetic import scenarios](https://github.com/snapsynapse/delegated-watch#try-it-on-the-synthetic-fixtures), including a refused counter regression |
 | How I document and check changes to agent skill bundles | [Skill Provenance](https://github.com/snapsynapse/skill-provenance) | [Change a copied file and see the validator name the mismatch](https://github.com/snapsynapse/skill-provenance#see-it-catch-a-changed-file), without running the target skill |
@@ -41,14 +41,10 @@ Each example has a stated scope and limits. For a role or project, let's compare
 
 | Project | What it provides |
 |---|---|
-| [A11y Audit](https://github.com/snapsynapse/skill-a11y-audit) | Accessibility regression checks against a reviewed baseline; [see the baseline gate work](https://github.com/snapsynapse/skill-a11y-audit#see-the-baseline-gate-work) |
 | [Knowledge-as-Code](https://github.com/snapsynapse/knowledge-as-code-template) | A generator for a sourced reference site's HTML, JSON API, discovery files, and optional local MCP interface |
 | [Harnessie Verify Action](https://github.com/snapsynapse/harnessie-verify-action) | Pull-request verification in CI; start with the [safe setup pattern](https://github.com/snapsynapse/harnessie-verify-action#quickstart-the-safe-pattern) |
-| [HardGuard25](https://github.com/snapsynapse/hardguard25) | Human-readable identifiers using a low-confusion alphabet; maintenance-only |
-| [substack2md](https://github.com/snapsynapse/substack2md) | Local, Obsidian-friendly Markdown from a Substack reading archive; maintenance-only |
 | [AIDR](https://github.com/snapsynapse/aidr) | One portable AI Decision Record for positions, preserved dissent, and human arbitration |
-| [Turnfile](https://github.com/snapsynapse/turnfile) | Explicit turns and auditable disagreement between peer agents; specification frozen, tooling maintained |
-| [Obligation First](https://github.com/snapsynapse/obligation-first) | Machine-readable structure around who owes what to whom in laws, cases, and agreements |
+| [Obligation First](https://github.com/snapsynapse/obligation-first) | Machine-readable structure around who owes what to whom in laws, cases, and agreements; maintenance-only |
 | [PubLedge](https://github.com/snapsynapse/publedge) | Portable publication records with source-to-manifest hash checks; standalone expansion is parked |
 | [AI Posture](https://github.com/snapsynapse/ai-posture) | A maintained supporting framework for understanding and communicating aggregated intelligence; new product development is paused |
 
@@ -65,6 +61,10 @@ Archived repositories remain available to read and fork. Retained references car
 |---|---|
 | [Agentlink](https://github.com/snapsynapse/agentlink) | Archived. Symlink-based sharing of one `AGENTS.md` across coding tools; a continuation of Martin Mose Facondini's [original project](https://github.com/snapsynapse/agentlink/blob/main/NOTICE) |
 | [PrompterKit](https://github.com/snapsynapse/prompter-kit) | Archived. Elgato Prompter text conversion, library backup, and CLI automation; the [project record](https://prompterkit.app/) remains online |
+| [A11y Audit](https://github.com/snapsynapse/skill-a11y-audit) | Archived; retired from public maintenance on November 30, 2026. Accessibility regression checks against a reviewed baseline; [see the baseline gate work](https://github.com/snapsynapse/skill-a11y-audit#see-the-baseline-gate-work). Review the frozen dependencies before running it |
+| [HardGuard25](https://github.com/snapsynapse/hardguard25) | Archived; complete, frozen reference as of November 30, 2026. Human-readable identifiers using a low-confusion alphabet; no ongoing security or compatibility support is promised |
+| [substack2md](https://github.com/snapsynapse/substack2md) | Archived; retired on November 29, 2026. Local, Obsidian-friendly Markdown from Substack posts; no further fixes, security patches, or releases |
+| [Turnfile](https://github.com/snapsynapse/turnfile) | Archived; retired on November 30, 2026. Preserved specification and tooling for explicit turns and auditable disagreement between peer agents, provided as is |
 | [AI Tool Watch](https://github.com/snapsynapse/ai-tool-watch) | Frozen reference. Retained AI capability records with sources and individual review dates; routine updates and scheduled verification have stopped |
 | [EveryAILaw](https://everyailaw.com/) | Retained, source-linked AI law reference; check each record's dates and qualifications |
 | [AI Incident Law](https://github.com/snapsynapse/ai-incident-law) | Frozen corpus of public legal and regulatory matters involving AI; retained search and MCP access, with a correction route |
