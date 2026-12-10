@@ -22,7 +22,7 @@ These projects show how I approach engineering, teaching, and accountable AI use
 | If you're evaluating... | Project | Start here |
 |---|---|---|
 | How I check agent-written changes before accepting them | [Harnessie](https://github.com/snapsynapse/harnessie) | [A recorded failure and fix](https://github.com/snapsynapse/harnessie#a-recorded-result), then [try checks on an existing change](https://github.com/snapsynapse/harnessie#try-it-on-your-own-change) |
-| How I turn an API behavior problem into a teachable standard and tool | [Graceful Boundaries](https://github.com/snapsynapse/graceful-boundaries), maintenance-only | [Grade an API's limit responses](https://github.com/snapsynapse/graceful-boundaries#grade-any-api-in-10-seconds) and follow the reported next step |
+| How I turn an API behavior problem into a teachable standard and tool | [Graceful Boundaries](https://github.com/snapsynapse/graceful-boundaries), inactive | [Grade an API's limit responses](https://github.com/snapsynapse/graceful-boundaries#grade-any-api-in-10-seconds) and follow the reported next step |
 | How I make an agent's setup instructions reviewable | [GuideCheck](https://github.com/snapsynapse/guidecheck) | [Reproduce a rejected guide, inspect the repair, and check it again](https://github.com/snapsynapse/guidecheck#try-it); conformance doesn't establish safety |
 | How I measure delegated AI work while preserving gaps and estimates | [Delegated Watch](https://github.com/snapsynapse/delegated-watch) | [Run the synthetic import scenarios](https://github.com/snapsynapse/delegated-watch#try-it-on-the-synthetic-fixtures), including a refused counter regression |
 | How I document and check changes to agent skill bundles | [Skill Provenance](https://github.com/snapsynapse/skill-provenance) | [Change a copied file and see the validator name the mismatch](https://github.com/snapsynapse/skill-provenance#see-it-catch-a-changed-file), without running the target skill |
@@ -44,11 +44,11 @@ Each example has a stated scope and limits. For a role or project, let's compare
 | [Knowledge-as-Code](https://github.com/snapsynapse/knowledge-as-code-template) | A generator for a sourced reference site's HTML, JSON API, discovery files, and optional local MCP interface |
 | [Harnessie Verify Action](https://github.com/snapsynapse/harnessie-verify-action) | Pull-request verification in CI; start with the [safe setup pattern](https://github.com/snapsynapse/harnessie-verify-action#quickstart-the-safe-pattern) |
 | [AIDR](https://github.com/snapsynapse/aidr) | One portable AI Decision Record for positions, preserved dissent, and human arbitration |
-| [Obligation First](https://github.com/snapsynapse/obligation-first) | Machine-readable structure around who owes what to whom in laws, cases, and agreements; maintenance-only |
+| [Obligation First](https://github.com/snapsynapse/obligation-first) | Machine-readable structure around who owes what to whom in laws, cases, and agreements; work in progress toward v1 |
 | [PubLedge](https://github.com/snapsynapse/publedge) | Portable publication records with source-to-manifest hash checks; standalone expansion is parked |
 | [AI Posture](https://github.com/snapsynapse/ai-posture) | A maintained supporting framework for understanding and communicating aggregated intelligence; new product development is paused |
 
-Maintenance-only means fixes and compatibility work within the existing scope.
+Inactive follows the [repostatus.org](https://www.repostatus.org/#inactive) wording: stable and usable, no longer actively developed, support and maintenance as time allows.
 
 </details>
 
